@@ -4,6 +4,8 @@ Provisioned from [`Qode-Fleet-Control/fleet-template-v1`](https://github.com/Qod
 lifecycle contract (`bin/`, `fleet.conf`, deploy workflows) with a
 Next.js starter laid on top.
 
+**UI:** build screens from the pre-installed design kit; read [DESIGN.md](DESIGN.md) first.
+
 ## Origin
 
     npx create-next-app@latest --ts --tailwind --eslint --app --src-dir --skip-install
@@ -55,9 +57,7 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+You can start editing the page by modifying `src/views/StartPage.tsx` (rendered by `src/app/page.tsx`). The page auto-updates as you edit the file.
 
 ## Learn More
 
